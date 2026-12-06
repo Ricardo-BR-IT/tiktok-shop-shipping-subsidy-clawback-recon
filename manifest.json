@@ -1,0 +1,28 @@
+{
+  "slug": "tiktok-shop-shipping-subsidy-clawback-recon",
+  "name": "TikTok Shop Shipping Subsidy Clawback Recon",
+  "platform": "tiktok",
+  "niche": "TikTok Shop & TikTok for Business • Logistics Margin & Subsidy Audit",
+  "pitch_summary": "Automates TikTok Shop order ledger reconciliation against logistics partner rate cards via TikTok Shop Open API v2 to recover missing weight-slab shipping subsidies and prevent unbilled fulfillment margin erosion.",
+  "price_display": "R$ 249,90/mês",
+  "actions": [
+    "fetch_shop_order_shipments",
+    "reconcile_subsidy_discrepancies",
+    "generate_clawback_dispute_file"
+  ],
+  "sample_payload": {
+    "shop_id": "BR_SHOP_99281734",
+    "order_id": "TKS-2025-BR-8839201",
+    "billed_weight_grams": 1450,
+    "actual_weight_grams": 920,
+    "platform_subsidy_amount": 12.5,
+    "actual_carrier_charge": 22.9,
+    "auto_dispute_flag": true
+  },
+  "scopes": [
+    "seller.order.read",
+    "seller.finance.read",
+    "seller.logistics.read"
+  ],
+  "payment_url": "https://buy.stripe.com/7sYdRb9kdcWud4wdIv9N22b"
+}
